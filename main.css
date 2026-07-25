@@ -1,0 +1,115 @@
+/* ================= BOARD ================= */
+
+.kanban-board{
+    max-width:1200px;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+/* ================= COLUMN ================= */
+
+.kanban-column{
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 20px;
+    min-height: 600px;
+    border: 1px solid #e2e8f0;
+}
+
+.column-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.column-header h2{
+    font-size: 22px;
+    color: #1e293b;
+}
+
+.task-count{
+    width: 34px;
+    height: 34px;
+
+    background: #2563eb;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ================= TASKS ================= */
+
+.task-list{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.task-card{
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    cursor: grab;
+
+    box-shadow: 0 8px 18px rgba(0,0,0,.08);
+
+    transition: .3s;
+}
+
+.task-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.task-card:active{
+    cursor: grabbing;
+}
+
+.task-card h3{
+    font-size: 18px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.task-card p{
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* ================= PRIORITY ================= */
+
+.priority{
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.high{
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.medium{
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.low{
+    background: #dcfce7;
+    color: #15803d;
+}

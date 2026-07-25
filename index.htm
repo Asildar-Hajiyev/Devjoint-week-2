@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanban</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="modal.css" />
+    <link rel="stylesheet" href="main.css" />
+    <script src="modal.js" defer></script>
+    <script src="drag.js" defer></script>
+    <script src="todo.js" defer></script>
+  </head>
+  <body>
+    <div class="kanban">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-left">
+          <div class="logo">K</div>
+
+          <div class="title">
+            <h1>Kanban İdarəetmə</h1>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Tapşırıq axınında axtar..." />
+          </div>
+
+          <select class="priority-filter">
+            <option>Bütün Prioritetlər</option>
+            <option>Yüksək</option>
+            <option>Orta</option>
+            <option>Aşağı</option>
+          </select>
+
+          <button class="add-task-btn">+ Yeni Tapşırıq</button>
+        </div>
+      </header>
+      <!-- Main -->
+      <main class="kanban-board">
+        <!-- Gözləmədə -->
+        <section class="kanban-column">
+          <div class="column-header">
+            <h2>📋 Gözləmədə</h2>
+            <span class="task-count">3</span>
+          </div>
+
+          <div class="task-list">
+            <div class="task-card" draggable="true">
+              <h3>API inteqrasiyası</h3>
+              <p>Backend API ilə əlaqəni qur.</p>
+              <span class="priority high">Yüksək</span>
+            </div>
+
+            <div class="task-card" draggable="true">
+              <h3>Navbar</h3>
+              <p>Responsive menyunu tamamla.</p>
+              <span class="priority medium">Orta</span>
+            </div>
+
+            <div class="task-card" draggable="true">
+              <h3>Footer</h3>
+              <p>Mobil görünüşü düzəlt.</p>
+              <span class="priority low">Aşağı</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- İcra olunur -->
+        <section class="kanban-column">
+          <div class="column-header">
+            <h2>🚀 İcra olunur</h2>
+            <span class="task-count">2</span>
+          </div>
+
+          <div class="task-list">
+            <div class="task-card" draggable="true">
+              <h3>Login Page</h3>
+              <p>Formik və Yup əlavə et.</p>
+              <span class="priority high">Yüksək</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tamamlandı -->
+        <section class="kanban-column">
+          <div class="column-header">
+            <h2>✅ Tamamlandı</h2>
+            <span class="task-count">1</span>
+          </div>
+
+          <div class="task-list">
+            <div class="task-card" draggable="true">
+              <h3>Hero Section</h3>
+              <p>UI tamamlandı.</p>
+              <span class="priority low">Aşağı</span>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- Modal -->
+      <div class="modal-overlay">
+        <div class="task-modal">
+          <div class="modal-header">
+            <h2>Yeni Tapşırıq</h2>
+
+            <button class="close-btn">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <form class="task-form">
+            <div class="form-group">
+              <label>Başlıq</label>
+              <input type="text" placeholder="Məs: API inteqrasiyası" />
+            </div>
+
+            <div class="form-group">
+              <label>Açıqlama</label>
+              <textarea placeholder="Tapşırıq haqqında qeyd..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Prioritet</label>
+
+              <select>
+                <option selected disabled>Prioritet seçin</option>
+                <option>Yüksək (High)</option>
+                <option>Orta (Medium)</option>
+                <option>Aşağı (Low)</option>
+              </select>
+            </div>
+
+            <div class="modal-actions">
+              <button type="button" class="cancel-btn">Ləğv et</button>
+
+              <button type="submit" class="save-btn">Yadda saxla</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
