@@ -1,0 +1,79 @@
+/* =================== RESPONSIVE =================== */
+
+/* 1024px */
+@media (max-width:1024px){
+
+    .header{
+        height:auto;
+        padding:20px;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    .header-right{
+        width:100%;
+        flex-wrap:wrap;
+        gap:12px;
+    }
+
+    .search-box{
+        flex:1;
+        min-width:250px;
+    }
+
+    .priority-filter{
+        flex:1;
+        min-width:180px;
+    }
+
+    .add-task-btn{
+        width:100%;
+    }
+
+    .kanban-board{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+
+/* 768px */
+@media (max-width:480px){
+
+    .kanban{
+        padding:15px;
+    }
+
+  
+
+    .title h1{
+        font-size:20px;
+    }
+
+  
+
+    .search-box,
+    .priority-filter,
+    .add-task-btn{
+        width:100%;
+    }
+
+    .kanban-board{
+        grid-template-columns:1fr;
+    }
+
+    .kanban-column{
+        min-height:auto;
+    }
+
+    .column-header h2{
+        font-size:20px;
+    }
+
+    .task-card h3{
+        font-size:17px;
+    }
+}
+
+

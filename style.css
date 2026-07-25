@@ -15,9 +15,10 @@ body{
 }
 
 .header{
-    max-width: 1200px;
+     width:100%;
+    max-width:1200px;
+    margin:auto; 
     height: 80px;
-    margin: auto;
     background: #fff;
     border-radius: 14px;
     padding: 0 25px;
@@ -28,6 +29,7 @@ body{
 
     box-shadow: 0 8px 25px rgba(0,0,0,.08);
 }
+
 
 /* Sol hissə */
 
@@ -132,3 +134,5 @@ body{
 .modal-overlay{
     display: none;
 }
+
+
