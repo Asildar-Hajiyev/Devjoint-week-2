@@ -58,14 +58,36 @@
 }
 
 .task-card{
+    position: relative;
     background: white;
     border-radius: 14px;
     padding: 18px;
     cursor: grab;
-
     box-shadow: 0 8px 18px rgba(0,0,0,.08);
-
     transition: .3s;
+}
+
+.delete-btn{
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ef4444;
+    color: white;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.delete-btn:hover{
+    background: #dc2626;
+    transform: scale(1.1);
 }
 
 .task-card:hover{

@@ -14,8 +14,9 @@
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="modal.css" />
     <link rel="stylesheet" href="main.css" />
-    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="responsive.css" />
     <script src="modal.js" defer></script>
+    <script src="search.js" defer></script>
     <script src="drag.js" defer></script>
     <script src="todo.js" defer></script>
   </head>
@@ -52,61 +53,28 @@
         <!-- Gözləmədə -->
         <section class="kanban-column">
           <div class="column-header">
-            <h2>📋 Gözləmədə</h2>
-            <span class="task-count">3</span>
+            <h2><span class="status-dot waiting"></span> Gözləmədə</h2>
           </div>
 
-          <div class="task-list">
-            <div class="task-card" draggable="true">
-              <h3>API inteqrasiyası</h3>
-              <p>Backend API ilə əlaqəni qur.</p>
-              <span class="priority high">Yüksək</span>
-            </div>
-
-            <div class="task-card" draggable="true">
-              <h3>Navbar</h3>
-              <p>Responsive menyunu tamamla.</p>
-              <span class="priority medium">Orta</span>
-            </div>
-
-            <div class="task-card" draggable="true">
-              <h3>Footer</h3>
-              <p>Mobil görünüşü düzəlt.</p>
-              <span class="priority low">Aşağı</span>
-            </div>
-          </div>
+          <div class="task-list"></div>
         </section>
 
         <!-- İcra olunur -->
         <section class="kanban-column">
           <div class="column-header">
-            <h2>🚀 İcra olunur</h2>
-            <span class="task-count">2</span>
+            <h2><span class="status-dot progress"></span> İcra olunur</h2>
           </div>
 
-          <div class="task-list">
-            <div class="task-card" draggable="true">
-              <h3>Login Page</h3>
-              <p>Formik və Yup əlavə et.</p>
-              <span class="priority high">Yüksək</span>
-            </div>
-          </div>
+          <div class="task-list"></div>
         </section>
 
         <!-- Tamamlandı -->
         <section class="kanban-column">
           <div class="column-header">
-            <h2>✅ Tamamlandı</h2>
-            <span class="task-count">1</span>
+            <h2><span class="status-dot completed"></span> Tamamlandı</h2>
           </div>
 
-          <div class="task-list">
-            <div class="task-card" draggable="true">
-              <h3>Hero Section</h3>
-              <p>UI tamamlandı.</p>
-              <span class="priority low">Aşağı</span>
-            </div>
-          </div>
+          <div class="task-list"></div>
         </section>
       </main>
       <!-- Modal -->
