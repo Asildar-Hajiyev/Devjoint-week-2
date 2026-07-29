@@ -72,3 +72,14 @@ Fayllar bir-biri ilə qlobal `window` obyekti üzərindən ünsiyyət qurur:
 - Vanilla JavaScript (ES6+)
 - Font Awesome (ikonlar)
 - Web Storage API (`localStorage`)
+
+## Ekran görüntüləri
+
+### Board
+![Board görünüşü](assets/1.jpg)
+
+### Yeni tapşırıq modalı
+![Modal görünüşü](assets/2.jpg)
+
+### Tapşırıqlarla dolu board
+![Dolu board](assets/3.jpg)
